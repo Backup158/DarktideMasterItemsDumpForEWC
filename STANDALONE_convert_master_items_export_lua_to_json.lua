@@ -1,7 +1,8 @@
 -- ##################################
 -- Self‑contained JSON encoder (no external libraries)
 -- ##################################
-local function json_encode(val, indent)
+-- JSON encoding, mimicing cjson.encode
+local function encode_json(val, indent)
     indent = indent or 0
     local sp = string.rep(" ", indent)
     local sp2 = string.rep(" ", indent + 2)
@@ -12,9 +13,14 @@ local function json_encode(val, indent)
     elseif typ == "boolean" then
         return tostring(val)
     elseif typ == "number" then
-        return tostring(val)
+        -- Print integer without decimal, float with %g
+        if val == math.floor(val) then
+            return string.format("%d", val)
+        else
+            return string.format("%g", val)
+        end
     elseif typ == "string" then
-        -- Escape special characters
+        -- Escape all required characters
         local escaped = val:gsub("\\", "\\\\")
         escaped = escaped:gsub('"', '\\"')
         escaped = escaped:gsub("\n", "\\n")
@@ -22,19 +28,19 @@ local function json_encode(val, indent)
         escaped = escaped:gsub("\t", "\\t")
         return '"' .. escaped .. '"'
     elseif typ == "table" then
-        -- Check if array (consecutive integer keys starting at 1)
+        -- Determine if it's an array (consecutive integer keys from 1)
         local is_array = true
-        local max = 0
+        local count = 0
         for k, _ in pairs(val) do
             if type(k) ~= "number" or k < 1 or k ~= math.floor(k) then
                 is_array = false
                 break
             end
-            if k > max then max = k end
+            count = count + 1
         end
-        if is_array and max > 0 then
-            -- Verify all indices 1..max exist
-            for i = 1, max do
+        if is_array then
+            -- Verify keys are 1..#val (no gaps)
+            for i = 1, count do
                 if val[i] == nil then
                     is_array = false
                     break
@@ -42,19 +48,20 @@ local function json_encode(val, indent)
             end
         end
 
-        if is_array and max > 0 then
+        if is_array and count > 0 then
             local parts = {}
-            for i = 1, max do
-                parts[i] = json_encode(val[i], indent)
+            for i = 1, count do
+                parts[i] = encode_json(val[i], indent)
             end
             return "[" .. table.concat(parts, ", ") .. "]"
         elseif not next(val) then
             return "{}"
         else
+            -- Object with key-value pairs
             local parts = {}
             for k, v in pairs(val) do
-                local key = json_encode(k, indent)
-                local value = json_encode(v, indent)
+                local key = encode_json(k, indent)
+                local value = encode_json(v, indent + 2)
                 table.insert(parts, sp2 .. key .. ": " .. value)
             end
             return "{\n" .. table.concat(parts, ",\n") .. "\n" .. sp .. "}"
@@ -178,77 +185,6 @@ local function check_if_table_entry_should_be_logged(file_name, table_entry)
         return false
     end
 end
-
--- JSON encoding, mimicing cjson.encode
-local function encode_json(val, indent)
-    indent = indent or 0
-    local sp = string.rep(" ", indent)
-    local sp2 = string.rep(" ", indent + 2)
-    local typ = type(val)
-
-    if typ == "nil" then
-        return "null"
-    elseif typ == "boolean" then
-        return tostring(val)
-    elseif typ == "number" then
-        -- Print integer without decimal, float with %g
-        if val == math.floor(val) then
-            return string.format("%d", val)
-        else
-            return string.format("%g", val)
-        end
-    elseif typ == "string" then
-        -- Escape all required characters
-        local escaped = val:gsub("\\", "\\\\")
-        escaped = escaped:gsub('"', '\\"')
-        escaped = escaped:gsub("\n", "\\n")
-        escaped = escaped:gsub("\r", "\\r")
-        escaped = escaped:gsub("\t", "\\t")
-        return '"' .. escaped .. '"'
-    elseif typ == "table" then
-        -- Determine if it's an array (consecutive integer keys from 1)
-        local is_array = true
-        local count = 0
-        for k, _ in pairs(val) do
-            if type(k) ~= "number" or k < 1 or k ~= math.floor(k) then
-                is_array = false
-                break
-            end
-            count = count + 1
-        end
-        if is_array then
-            -- Verify keys are 1..#val (no gaps)
-            for i = 1, count do
-                if val[i] == nil then
-                    is_array = false
-                    break
-                end
-            end
-        end
-
-        if is_array and count > 0 then
-            local parts = {}
-            for i = 1, count do
-                parts[i] = encode_json(val[i], indent)
-            end
-            return "[" .. table.concat(parts, ", ") .. "]"
-        elseif not next(val) then
-            return "{}"
-        else
-            -- Object with key-value pairs
-            local parts = {}
-            for k, v in pairs(val) do
-                local key = encode_json(k, indent)
-                local value = encode_json(v, indent + 2)
-                table.insert(parts, sp2 .. key .. ": " .. value)
-            end
-            return "{\n" .. table.concat(parts, ",\n") .. "\n" .. sp .. "}"
-        end
-    else
-        error("Unsupported type: " .. typ)
-    end
-end
-
 
 -- ##################################
 -- Execution
