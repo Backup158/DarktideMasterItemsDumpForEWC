@@ -135,6 +135,7 @@ local function check_if_table_entry_should_be_logged(file_name, table_entry)
     local allow_cc_player_trinket = true
     local allow_cc_grenade = true
     local allow_cc_bullets = true
+    local allow_cc_trails = false
     local allow_cc_enemy_weapon = true
     -- Evil Ass Base Unit
     --   These get accepted under common cases, but may be considered exceptions
@@ -153,12 +154,14 @@ local function check_if_table_entry_should_be_logged(file_name, table_entry)
     local entry_is_player_trinket = (table_entry.attach_node == "ap_trinket (string)") 
     local entry_is_grenade = (string_find(file_name, "content/items/weapons/player/grenade")) 
     local entry_is_bullets = (string_find(file_name, "content/items/weapons/player/ranged/bullets")) 
+    local entry_is_trails = (string_find(file_name, "content/items/weapons/player/melee/trails")) 
     local entry_is_enemy_weapon = (string_find(file_name, "content/items/weapons/minions/")) 
     local final_entry_is_valid = (
         (entry_is_player_weapon_attachment and allow_cc_player_weapon_attachment) or 
         (entry_is_player_trinket and allow_cc_player_trinket) or 
         (entry_is_grenade and allow_cc_grenade) or 
         (entry_is_bullets and allow_cc_bullets) or 
+        (entry_is_trails and allow_cc_trails) or 
         (entry_is_enemy_weapon and allow_cc_enemy_weapon)
     ) -- Indenting like this makes me a psycho
 
