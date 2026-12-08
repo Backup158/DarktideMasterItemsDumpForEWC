@@ -1,0 +1,518 @@
+{
+  "content/items/weapons/player/ranged/shafts/2h_maul_shaft_01": {
+    "base_unit": "content/weapons/player/melee/2h_maul/attachments/shaft_01/shaft_01",
+    "attach_node": "rp_thunder_hammer_chained_rig"
+  },
+  "content/items/weapons/player/melee/blades/combat_knife_blade_12": {
+    "base_unit": "content/weapons/player/melee/combat_knife/attachments/blade_12/blade_12",
+    "attach_node": "ap_blade_01"
+  },
+  "content/items/weapons/player/ranged/underbarrels/shotgun_pump_action_underbarrel_04": {
+    "base_unit": "content/weapons/player/ranged/shotgun_pump_action/attachments/underbarrel_04/underbarrel_04",
+    "attach_node": "ap_underbarrel_01"
+  },
+  "content/items/weapons/player/ranged/barrels/melta_gun_barrel_ml01": {
+    "base_unit": "content/weapons/player/ranged/melta_gun/attachments/barrel_ml01/barrel_ml01",
+    "attach_node": "ap_barrel_01"
+  },
+  "content/items/weapons/player/ranged/muzzles/autogun_rifle_killshot_muzzle_07": {
+    "base_unit": "content/weapons/player/ranged/autogun_rifle_killshot/attachments/muzzle_07/muzzle_07",
+    "attach_node": "ap_muzzle_01"
+  },
+  "content/items/weapons/player/ranged/chains/crossbow_p1_m1_chain": {
+    "base_unit": "content/weapons/player/ranged/crossbow/attachments/receiver_01/receiver_01_chain",
+    "attach_node": "rp_receiver_01"
+  },
+  "content/items/weapons/player/melee/pommels/axe_pommel_08": {
+    "base_unit": "content/weapons/player/melee/axe/attachments/pommel_08/pommel_08",
+    "attach_node": "ap_pommel_01"
+  },
+  "content/items/weapons/player/ranged/emblems/flamer_pistol_emblem_01": {
+    "base_unit": "content/weapons/player/ranged/flamer_pistol/attachments/emblem_01/emblem_01",
+    "attach_node": "ap_emblem_01"
+  },
+  "content/items/weapons/player/ranged/magazines/crossbow_magazine_deluxe01": {
+    "base_unit": "content/weapons/player/ranged/crossbow/attachments/magazine_deluxe01/magazine_deluxe01",
+    "attach_node": "ap_magazine_01"
+  },
+  "content/items/weapons/player/ranged/grips/flamer_pistol_grip_deluxe01": {
+    "base_unit": "content/weapons/player/ranged/flamer_pistol/attachments/grip_deluxe01/grip_deluxe01",
+    "attach_node": "ap_grip_01"
+  },
+  "content/items/weapons/player/ranged/grips/melta_gun_grip_01": {
+    "base_unit": "content/weapons/player/ranged/melta_gun/attachments/grip_01/grip_01",
+    "attach_node": "ap_grip_01"
+  },
+  "content/items/weapons/player/ranged/recievers/lasgun_rifle_receiver_07": {
+    "base_unit": "content/weapons/player/ranged/lasgun_rifle/attachments/receiver_07/receiver_07",
+    "attach_node": "rp_lasgun_chained_rig"
+  },
+  "content/items/weapons/player/ranged/barrels/lasgun_pistol_barrel_09": {
+    "base_unit": "content/weapons/player/ranged/lasgun_pistol/attachments/barrel_10/barrel_10",
+    "attach_node": "ap_barrel_01"
+  },
+  "content/items/weapons/player/ranged/emblems/flamer_pistol_emblem_deluxe01": {
+    "base_unit": "content/weapons/player/ranged/flamer_pistol/attachments/emblem_deluxe01/emblem_deluxe01",
+    "attach_node": "ap_emblem_01"
+  },
+  "content/items/weapons/player/melee/chains/2h_chain_sword_p2_chain_01": {
+    "base_unit": "content/weapons/player/melee/2h_chain_sword_p2/attachments/chain_01/chain_63_01",
+    "attach_node": "ap_chain_01"
+  },
+  "content/items/weapons/player/ranged/connectors/melta_gun_connector_02": {
+    "base_unit": "content/weapons/player/ranged/melta_gun/attachments/connector_02/connector_02",
+    "attach_node": "ap_connector_01"
+  },
+  "content/items/weapons/player/melee/grips/combat_sword_grip_07": {
+    "base_unit": "content/weapons/player/melee/combat_sword/attachments/grip_07/grip_07",
+    "attach_node": "rp_combat_sword_chained_rig"
+  },
+  "content/items/weapons/player/melee/grips/combat_sword_grip_deluxe01": {
+    "base_unit": "content/weapons/player/melee/combat_sword/attachments/grip_deluxe01/grip_deluxe01",
+    "attach_node": "rp_combat_sword_chained_rig"
+  },
+  "content/items/weapons/player/ranged/shafts/2h_maul_shaft_deluxe01": {
+    "base_unit": "content/weapons/player/melee/2h_maul/attachments/shaft_deluxe01/shaft_deluxe01",
+    "attach_node": "rp_thunder_hammer_chained_rig"
+  },
+  "content/items/weapons/player/ranged/barrels/boltgun_pistol_barrel_05": {
+    "base_unit": "content/weapons/player/ranged/bolt_pistol/attachments/barrel_05/barrel_05",
+    "attach_node": "ap_barrel_01"
+  },
+  "content/items/weapons/player/ranged/recievers/lasgun_pistol_receiver_10": {
+    "base_unit": "content/weapons/player/ranged/lasgun_pistol/attachments/receiver_10/receiver_10",
+    "attach_node": "rp_laspistol_chained_rig"
+  },
+  "content/items/weapons/player/ranged/recievers/flamer_pistol_receiver_01": {
+    "base_unit": "content/weapons/player/ranged/flamer_pistol/attachments/receiver_01/receiver_01",
+    "attach_node": "rp_flamer_rifle_chained_rig"
+  },
+  "content/items/weapons/player/ranged/magazines/flamer_pistol_magazine_01": {
+    "base_unit": "content/weapons/player/ranged/flamer_pistol/attachments/magazine_01/magazine_01",
+    "attach_node": "ap_magazine_01"
+  },
+  "content/items/weapons/player/melee/full/2h_chain_sword_p2_blade_ml01": {
+    "base_unit": "content/weapons/player/melee/2h_chain_sword_p2/attachments/blade_ml01/blade_ml01",
+    "attach_node": "ap_body_01"
+  },
+  "content/items/weapons/player/melee/connectors/2h_maul_connector_ml01": {
+    "base_unit": "content/weapons/player/melee/2h_maul/attachments/connector_ml01/connector_ml01",
+    "attach_node": "ap_connector_01"
+  },
+  "content/items/weapons/player/melee/pommels/2h_maul_pommel_ml01": {
+    "base_unit": "content/weapons/player/melee/2h_maul/attachments/pommel_ml01/pommel_ml01",
+    "attach_node": "ap_pommel_01"
+  },
+  "content/items/weapons/player/melee/grips/2h_chain_sword_p2_grip_01": {
+    "base_unit": "content/weapons/player/melee/2h_chain_sword_p2/attachments/grip_01/grip_01",
+    "attach_node": "rp_2h_chain_sword_chained_rig"
+  },
+  "content/items/weapons/player/melee/blades/combat_sword_blade_08": {
+    "base_unit": "content/weapons/player/melee/combat_sword/attachments/blade_08/blade_08",
+    "attach_node": "ap_blade_01"
+  },
+  "content/items/weapons/player/ranged/stocks/lasgun_pistol_stock_06": {
+    "base_unit": "content/weapons/player/ranged/lasgun_pistol/attachments/stock_06/stock_06",
+    "attach_node": "ap_stock_01"
+  },
+  "content/items/weapons/player/melee/heads/2h_maul_head_01": {
+    "base_unit": "content/weapons/player/melee/2h_maul/attachments/head_01/head_01",
+    "attach_node": "ap_head_01"
+  },
+  "content/items/weapons/player/ranged/underbarrels/crossbow_underbarrel_01": {
+    "base_unit": "content/weapons/player/ranged/crossbow/attachments/underbarrel_01/underbarrel_01",
+    "attach_node": "ap_underbarrel_01"
+  },
+  "content/items/weapons/player/ranged/magazines/melta_gun_magazine_ml01": {
+    "base_unit": "content/weapons/player/ranged/melta_gun/attachments/magazine_ml01/magazine_ml01",
+    "attach_node": "ap_magazine_01"
+  },
+  "content/items/weapons/player/ranged/grips/lasgun_rifle_grip_08": {
+    "base_unit": "content/weapons/player/ranged/lasgun_rifle/attachments/grip_08/grip_08",
+    "attach_node": "ap_grip_01"
+  },
+  "content/items/weapons/player/ranged/grips/flamer_pistol_grip_01": {
+    "base_unit": "content/weapons/player/ranged/flamer_pistol/attachments/grip_01/grip_01",
+    "attach_node": "ap_grip_01"
+  },
+  "content/items/weapons/player/ranged/magazines/stubgun_heavy_ogryn_magazine_07": {
+    "base_unit": "content/weapons/player/ranged/stubgun_heavy_ogryn/attachments/magazine_07/magazine_07",
+    "attach_node": "ap_magazine_01"
+  },
+  "content/items/weapons/player/ranged/recievers/flamer_pistol_receiver_deluxe01": {
+    "base_unit": "content/weapons/player/ranged/flamer_pistol/attachments/receiver_deluxe01/receiver_deluxe01",
+    "attach_node": "rp_flamer_rifle_chained_rig"
+  },
+  "content/items/weapons/player/melee/blades/combat_sword_blade_ml02": {
+    "base_unit": "content/weapons/player/melee/combat_sword/attachments/blade_ml02/blade_ml02",
+    "attach_node": "ap_blade_01"
+  },
+  "content/items/weapons/player/melee/hilts/2h_force_sword_hilt_06": {
+    "base_unit": "content/weapons/player/melee/2h_force_sword/attachments/hilt_06/hilt_06",
+    "attach_node": "ap_hilt_01"
+  },
+  "content/items/weapons/player/ranged/recievers/melta_gun_receiver_ml01": {
+    "base_unit": "content/weapons/player/ranged/melta_gun/attachments/receiver_ml01/receiver_ml01",
+    "attach_node": "rp_melta_gun_chained_rig"
+  },
+  "content/items/weapons/player/ranged/barrels/autogun_rifle_barrel_killshot_07": {
+    "base_unit": "content/weapons/player/ranged/autogun_rifle_killshot/attachments/barrel_07/barrel_07",
+    "attach_node": "ap_barrel_01"
+  },
+  "content/items/weapons/player/shields/blessed_shield_ml01": {
+    "base_unit": "content/weapons/player/shields/blessed_shield/attachments/blessed_shield_ml01/blessed_shield_ml01",
+    "attach_node": "rp_blessed_shield_chained_rig"
+  },
+  "content/items/weapons/player/ranged/barrels/crossbow_barrel_01": {
+    "base_unit": "content/weapons/player/ranged/crossbow/attachments/barrel_01/barrel_01",
+    "attach_node": "ap_barrel_01"
+  },
+  "content/items/weapons/player/melee/grips/2h_chain_sword_p2_grip_ml01": {
+    "base_unit": "content/weapons/player/melee/2h_chain_sword_p2/attachments/grip_ml01/grip_ml01",
+    "attach_node": "rp_2h_chain_sword_chained_rig"
+  },
+  "content/items/weapons/player/melee/grips/combat_sword_grip_09": {
+    "base_unit": "content/weapons/player/melee/combat_sword/attachments/grip_09/grip_09",
+    "attach_node": "rp_combat_sword_chained_rig"
+  },
+  "content/items/weapons/player/ranged/grips/stubgun_heavy_ogryn_grip_04": {
+    "base_unit": "content/weapons/player/ranged/stubgun_heavy_ogryn/attachments/grip_04/grip_04",
+    "attach_node": "ap_grip_01"
+  },
+  "content/items/weapons/player/shields/blessed_shield_deluxe01": {
+    "base_unit": "content/weapons/player/shields/blessed_shield/attachments/blessed_shield_deluxe01/blessed_shield_deluxe01",
+    "attach_node": "rp_blessed_shield_chained_rig"
+  },
+  "content/items/weapons/player/melee/heads/2h_maul_head_ml01": {
+    "base_unit": "content/weapons/player/melee/2h_maul/attachments/head_ml01/head_ml01",
+    "attach_node": "ap_head_01"
+  },
+  "content/items/weapons/player/ranged/magazines/lasgun_pistol_magazine_08": {
+    "base_unit": "content/weapons/player/ranged/lasgun_pistol/attachments/magazine_04/magazine_04",
+    "attach_node": "ap_magazine_02"
+  },
+  "content/items/weapons/player/melee/pommels/2h_force_sword_pommel_06": {
+    "base_unit": "content/weapons/player/melee/2h_force_sword/attachments/pommel_06/pommel_06",
+    "attach_node": "ap_pommel_01"
+  },
+  "content/items/weapons/player/ranged/barrels/flamer_pistol_barrel_ml01": {
+    "base_unit": "content/weapons/player/ranged/flamer_pistol/attachments/barrel_ml01/barrel_ml01",
+    "attach_node": "ap_barrel_01"
+  },
+  "content/items/weapons/player/ranged/sights/boltgun_pistol_sight_04": {
+    "base_unit": "content/weapons/player/ranged/bolt_pistol/attachments/sight_05/sight_05",
+    "attach_node": "ap_sight_01"
+  },
+  "content/items/weapons/player/melee/full/shotgun_grenade_full_10": {
+    "base_unit": "content/weapons/player/ranged/shotgun_grenade/attachments/body_10/body_10",
+    "attach_node": "rp_shotgun_grenade_chained_rig"
+  },
+  "content/items/weapons/player/ranged/magazines/flamer_pistol_magazine_deluxe01": {
+    "base_unit": "content/weapons/player/ranged/flamer_pistol/attachments/magazine_deluxe01/magazine_deluxe01",
+    "attach_node": "ap_magazine_01"
+  },
+  "content/items/weapons/player/ranged/recievers/flamer_pistol_receiver_ml01": {
+    "base_unit": "content/weapons/player/ranged/flamer_pistol/attachments/receiver_ml01/receiver_ml01",
+    "attach_node": "rp_flamer_rifle_chained_rig"
+  },
+  "content/items/weapons/player/melee/heads/ogryn_hammer_2h_head_04": {
+    "base_unit": "content/weapons/player/melee/2h_hammer_ogryn/attachments/head_04/head_04",
+    "attach_node": "ap_head_01"
+  },
+  "content/items/weapons/player/ranged/magazines/flamer_pistol_magazine_ml01": {
+    "base_unit": "content/weapons/player/ranged/flamer_pistol/attachments/magazine_ml01/magazine_ml01",
+    "attach_node": "ap_magazine_01"
+  },
+  "content/items/weapons/player/melee/heads/axe_head_08": {
+    "base_unit": "content/weapons/player/melee/axe/attachments/head_08/head_08",
+    "attach_node": "ap_head_01"
+  },
+  "content/items/weapons/player/ranged/barrels/shotgun_pump_action_barrel_04": {
+    "base_unit": "content/weapons/player/ranged/shotgun_pump_action/attachments/barrel_04/barrel_04",
+    "attach_node": "ap_barrel_01"
+  },
+  "content/items/weapons/player/ranged/shafts/2h_maul_shaft_ml01": {
+    "base_unit": "content/weapons/player/melee/2h_maul/attachments/shaft_ml01/shaft_ml01",
+    "attach_node": "rp_thunder_hammer_chained_rig"
+  },
+  "content/items/weapons/player/ranged/muzzles/lasgun_pistol_muzzle_08": {
+    "base_unit": "content/weapons/player/ranged/lasgun_pistol/attachments/muzzle_08/muzzle_08",
+    "attach_node": "ap_muzzle_01"
+  },
+  "content/items/weapons/player/ranged/grips/lasgun_rifle_elysian_grip_04": {
+    "base_unit": "content/weapons/player/ranged/lasgun_rifle_elysian/attachments/grip_04/grip_04",
+    "attach_node": "ap_grip_01"
+  },
+  "content/items/weapons/player/ranged/grips/flamer_pistol_grip_ml01": {
+    "base_unit": "content/weapons/player/ranged/flamer_pistol/attachments/grip_ml01/grip_ml01",
+    "attach_node": "ap_grip_01"
+  },
+  "content/items/weapons/player/ranged/grips/crossbow_grip_deluxe01": {
+    "base_unit": "content/weapons/player/ranged/crossbow/attachments/grip_deluxe01/grip_deluxe01",
+    "attach_node": "ap_grip_01"
+  },
+  "content/items/weapons/player/ranged/grips/melta_gun_grip_ml01": {
+    "base_unit": "content/weapons/player/ranged/melta_gun/attachments/grip_ml01/grip_ml01",
+    "attach_node": "ap_grip_01"
+  },
+  "content/items/weapons/player/ranged/stocks/lasgun_rifle_elysian_stock_06": {
+    "base_unit": "content/weapons/player/ranged/lasgun_rifle_elysian/attachments/stock_06/stock_06",
+    "attach_node": "ap_stock_01"
+  },
+  "content/items/weapons/player/ranged/chains/crossbow_p1_m1_chain_deluxe": {
+    "base_unit": "content/weapons/player/ranged/crossbow/attachments/receiver_deluxe01/receiver_deluxe01_chain",
+    "attach_node": "rp_receiver_deluxe01"
+  },
+  "content/items/weapons/player/ranged/connectors/melta_gun_connector_ml01": {
+    "base_unit": "content/weapons/player/ranged/melta_gun/attachments/connector_ml01/connector_ml01",
+    "attach_node": "ap_connector_01"
+  },
+  "content/items/weapons/player/melee/connectors/2h_maul_connector_deluxe01": {
+    "base_unit": "content/weapons/player/melee/2h_maul/attachments/connector_deluxe01/connector_deluxe01",
+    "attach_node": "ap_connector_01"
+  },
+  "content/items/weapons/player/ranged/magazines/melta_gun_magazine_01": {
+    "base_unit": "content/weapons/player/ranged/melta_gun/attachments/magazine_01/magazine_01",
+    "attach_node": "ap_magazine_01"
+  },
+  "content/items/weapons/player/ranged/muzzles/lasgun_rifle_muzzle_08": {
+    "base_unit": "content/weapons/player/ranged/lasgun_rifle/attachments/muzzle_08/muzzle_08",
+    "attach_node": "ap_muzzle_01"
+  },
+  "content/items/weapons/player/ranged/grips/lasgun_pistol_grip_06": {
+    "base_unit": "content/weapons/player/ranged/lasgun_pistol/attachments/grip_06/grip_06",
+    "attach_node": "ap_grip_01"
+  },
+  "content/items/weapons/player/ranged/sights/shotgun_grenade_sight_09": {
+    "base_unit": "content/weapons/player/ranged/shotgun_grenade/attachments/sight_08/sight_08",
+    "attach_node": "ap_sight_01"
+  },
+  "content/items/weapons/player/ranged/magazines/lasgun_rifle_magazine_04": {
+    "base_unit": "content/weapons/player/ranged/lasgun_rifle/attachments/magazine_04/magazine_04",
+    "attach_node": "ap_magazine_01"
+  },
+  "content/items/weapons/player/ranged/barrels/flamer_pistol_barrel_deluxe01": {
+    "base_unit": "content/weapons/player/ranged/flamer_pistol/attachments/barrel_deluxe01/barrel_deluxe01",
+    "attach_node": "ap_barrel_01"
+  },
+  "content/items/weapons/player/melee/full/2h_chain_sword_p2_blade_01": {
+    "base_unit": "content/weapons/player/melee/2h_chain_sword_p2/attachments/blade_01/blade_01",
+    "attach_node": "ap_body_01"
+  },
+  "content/items/weapons/player/melee/grips/2h_force_sword_grip_06": {
+    "base_unit": "content/weapons/player/melee/2h_force_sword/attachments/grip_06/grip_06",
+    "attach_node": "rp_2h_force_sword_chained_rig"
+  },
+  "content/items/weapons/player/shields/blessed_shield_01": {
+    "base_unit": "content/weapons/player/shields/blessed_shield/attachments/blessed_shield_01/blessed_shield_01",
+    "attach_node": "rp_blessed_shield_chained_rig"
+  },
+  "content/items/weapons/player/melee/grips/combat_knife_grip_10": {
+    "base_unit": "content/weapons/player/melee/combat_knife/attachments/grip_10/grip_10",
+    "attach_node": "rp_combat_knife_chained_rig"
+  },
+  "content/items/weapons/player/ranged/barrels/lasgun_rifle_barrel_13": {
+    "base_unit": "content/weapons/player/ranged/lasgun_rifle/attachments/barrel_13/barrel_13",
+    "attach_node": "ap_barrel_01"
+  },
+  "content/items/weapons/player/trinkets/trinket_9b": {
+    "base_unit": "content/weapons/player/attachments/trinkets/trinket_9b/trinket_9b",
+    "attach_node": "ap_trinket"
+  },
+  "content/items/weapons/player/ranged/grips/melta_gun_grip_02": {
+    "base_unit": "content/weapons/player/ranged/melta_gun/attachments/grip_02/grip_02",
+    "attach_node": "ap_grip_01"
+  },
+  "content/items/weapons/player/ranged/recievers/crossbow_receiver_ml01": {
+    "base_unit": "content/weapons/player/ranged/crossbow/attachments/receiver_ml01/receiver_ml01",
+    "attach_node": "nil"
+  },
+  "content/items/weapons/player/ranged/recievers/crossbow_receiver_01": {
+    "base_unit": "content/weapons/player/ranged/crossbow/attachments/receiver_01/receiver_01",
+    "attach_node": "nil"
+  },
+  "content/items/weapons/player/melee/blades/2h_force_sword_blade_06": {
+    "base_unit": "content/weapons/player/melee/2h_force_sword/attachments/blade_06/blade_06",
+    "attach_node": "ap_blade_01"
+  },
+  "content/items/weapons/player/ranged/recievers/stubgun_heavy_ogryn_receiver_07": {
+    "base_unit": "content/weapons/player/ranged/stubgun_heavy_ogryn/attachments/receiver_07/receiver_07",
+    "attach_node": "rp_stubgun_heavy_ogryn_chained_rig"
+  },
+  "content/items/weapons/player/ranged/recievers/boltgun_pistol_receiver_10": {
+    "base_unit": "content/weapons/player/ranged/bolt_pistol/attachments/receiver_10/receiver_10",
+    "attach_node": "rp_bolt_gun_rig"
+  },
+  "content/items/weapons/player/ranged/recievers/lasgun_rifle_elysian_receiver_10": {
+    "base_unit": "content/weapons/player/ranged/lasgun_rifle_elysian/attachments/receiver_10/receiver_10",
+    "attach_node": "rp_lasgun_elysian_chained_rig"
+  },
+  "content/items/weapons/player/melee/grips/axe_grip_09": {
+    "base_unit": "content/weapons/player/melee/axe/attachments/grip_09/grip_09",
+    "attach_node": "rp_grip_01"
+  },
+  "content/items/weapons/player/ranged/recievers/melta_gun_receiver_01": {
+    "base_unit": "content/weapons/player/ranged/melta_gun/attachments/receiver_01/receiver_01",
+    "attach_node": "rp_melta_gun_chained_rig"
+  },
+  "content/items/weapons/player/ranged/barrels/flamer_pistol_barrel_01": {
+    "base_unit": "content/weapons/player/ranged/flamer_pistol/attachments/barrel_01/barrel_01",
+    "attach_node": "ap_barrel_01"
+  },
+  "content/items/weapons/player/ranged/grips/boltgun_pistol_grip_04": {
+    "base_unit": "content/weapons/player/ranged/bolt_pistol/attachments/grip_04/grip_04",
+    "attach_node": "ap_grip_01"
+  },
+  "content/items/weapons/player/melee/grips/2h_chain_sword_p2_grip_deluxe01": {
+    "base_unit": "content/weapons/player/melee/2h_chain_sword_p2/attachments/grip_deluxe01/grip_deluxe01",
+    "attach_node": "rp_2h_chain_sword_chained_rig"
+  },
+  "content/items/weapons/player/ranged/underbarrels/crossbow_underbarrel_deluxe01": {
+    "base_unit": "content/weapons/player/ranged/crossbow/attachments/underbarrel_deluxe01/underbarrel_deluxe01",
+    "attach_node": "ap_underbarrel_01"
+  },
+  "content/items/weapons/player/melee/pommels/2h_maul_pommel_01": {
+    "base_unit": "content/weapons/player/melee/2h_maul/attachments/pommel_01/pommel_01",
+    "attach_node": "ap_pommel_01"
+  },
+  "content/items/weapons/player/ranged/barrels/melta_gun_barrel_01": {
+    "base_unit": "content/weapons/player/ranged/melta_gun/attachments/barrel_01/barrel_01",
+    "attach_node": "ap_barrel_01"
+  },
+  "content/items/weapons/player/melee/shafts/ogryn_hammer_shaft_04": {
+    "base_unit": "content/weapons/player/melee/2h_hammer_ogryn/attachments/shaft_04/shaft_04",
+    "attach_node": "wpn_2h_ogryn_hammer_chained_rig"
+  },
+  "content/items/weapons/player/ranged/stocks/shotgun_pump_action_stock_04": {
+    "base_unit": "content/weapons/player/ranged/shotgun_pump_action/attachments/stock_04/stock_04",
+    "attach_node": "ap_stock_01"
+  },
+  "content/items/weapons/player/ranged/recievers/shotgun_rifle_receiver_05": {
+    "base_unit": "content/weapons/player/ranged/shotgun_pump_action/attachments/receiver_01/receiver_01",
+    "attach_node": "rp_shotgun_rig"
+  },
+  "content/items/weapons/player/melee/heads/2h_maul_head_deluxe01": {
+    "base_unit": "content/weapons/player/melee/2h_maul/attachments/head_deluxe01/head_deluxe01",
+    "attach_node": "ap_head_01"
+  },
+  "content/items/weapons/player/ranged/grips/crossbow_grip_ml01": {
+    "base_unit": "content/weapons/player/ranged/crossbow/attachments/grip_ml01/grip_ml01",
+    "attach_node": "ap_grip_01"
+  },
+  "content/items/weapons/player/shields/blessed_shield_02": {
+    "base_unit": "content/weapons/player/shields/blessed_shield/attachments/blessed_shield_02/blessed_shield_02",
+    "attach_node": "rp_blessed_shield_chained_rig"
+  },
+  "content/items/weapons/player/ranged/magazines/crossbow_magazine_01": {
+    "base_unit": "content/weapons/player/ranged/crossbow/attachments/magazine_01/magazine_01",
+    "attach_node": "ap_magazine_01"
+  },
+  "content/items/weapons/player/melee/pommels/2h_maul_pommel_deluxe01": {
+    "base_unit": "content/weapons/player/melee/2h_maul/attachments/pommel_deluxe01/pommel_deluxe01",
+    "attach_node": "ap_pommel_01"
+  },
+  "content/items/weapons/player/ranged/stocks/autogun_rifle_killshot_stock_04": {
+    "base_unit": "content/weapons/player/ranged/autogun_rifle_killshot/attachments/stock_04/stock_04",
+    "attach_node": "ap_stock_01"
+  },
+  "content/items/weapons/player/melee/full/2h_chain_sword_p2_blade_deluxe01": {
+    "base_unit": "content/weapons/player/melee/2h_chain_sword_p2/attachments/blade_deluxe01/blade_deluxe01",
+    "attach_node": "ap_body_01"
+  },
+  "content/items/weapons/player/ranged/emblems/flamer_pistol_emblem_ml01": {
+    "base_unit": "content/weapons/player/ranged/flamer_pistol/attachments/emblem_ml01/emblem_ml01",
+    "attach_node": "ap_emblem_01"
+  },
+  "content/items/weapons/player/melee/trails/2h_maul_trail_01": {
+    "base_unit": "content/weapons/player/melee/2h_maul/attachments/trail_01/trail_01",
+    "attach_node": "rp_2h_maul_chained_rig"
+  },
+  "content/items/weapons/player/ranged/grips/autogun_rifle_grip_killshot_02": {
+    "base_unit": "content/weapons/player/ranged/autogun_rifle_killshot/attachments/grip_02/grip_02",
+    "attach_node": "ap_grip_01"
+  },
+  "content/items/weapons/player/ranged/magazines/lasgun_pistol_magazine_07": {
+    "base_unit": "content/weapons/player/ranged/lasgun_pistol/attachments/magazine_04/magazine_04",
+    "attach_node": "ap_magazine_01"
+  },
+  "content/items/weapons/player/ranged/connectors/melta_gun_connector_01": {
+    "base_unit": "content/weapons/player/ranged/melta_gun/attachments/connector_01/connector_01",
+    "attach_node": "ap_connector_01"
+  },
+  "content/items/weapons/player/ranged/barrels/crossbow_barrel_deluxe01": {
+    "base_unit": "content/weapons/player/ranged/crossbow/attachments/barrel_deluxe01/barrel_deluxe01",
+    "attach_node": "ap_barrel_01"
+  },
+  "content/items/weapons/player/ranged/recievers/crossbow_receiver_deluxe01": {
+    "base_unit": "content/weapons/player/ranged/crossbow/attachments/receiver_deluxe01/receiver_deluxe01",
+    "attach_node": "nil"
+  },
+  "content/items/weapons/player/ranged/recievers/melta_gun_receiver_02": {
+    "base_unit": "content/weapons/player/ranged/melta_gun/attachments/receiver_02/receiver_02",
+    "attach_node": "rp_melta_gun_chained_rig"
+  },
+  "content/items/weapons/player/melee/blades/combat_sword_blade_deluxe01": {
+    "base_unit": "content/weapons/player/melee/combat_sword/attachments/blade_deluxe01/blade_deluxe01",
+    "attach_node": "ap_blade_01"
+  },
+  "content/items/weapons/player/ranged/magazines/crossbow_magazine_ml01": {
+    "base_unit": "content/weapons/player/ranged/crossbow/attachments/magazine_ml01/magazine_ml01",
+    "attach_node": "ap_magazine_01"
+  },
+  "content/items/weapons/player/ranged/barrels/stubgun_heavy_ogryn_barrel_07": {
+    "base_unit": "content/weapons/player/ranged/stubgun_heavy_ogryn/attachments/barrel_07/barrel_07",
+    "attach_node": "ap_barrel_01"
+  },
+  "content/items/weapons/player/ranged/grips/shotgun_grenade_grip_09": {
+    "base_unit": "content/weapons/player/ranged/shotgun_grenade/attachments/grip_09/grip_09",
+    "attach_node": "ap_grip_01"
+  },
+  "content/items/weapons/player/ranged/stocks/lasgun_rifle_stock_09": {
+    "base_unit": "content/weapons/player/ranged/lasgun_rifle/attachments/stock_09/stock_09",
+    "attach_node": "ap_stock_01"
+  },
+  "content/items/weapons/player/ranged/barrels/melta_gun_barrel_02": {
+    "base_unit": "content/weapons/player/ranged/melta_gun/attachments/barrel_02/barrel_02",
+    "attach_node": "ap_barrel_01"
+  },
+  "content/items/weapons/player/melee/grips/combat_sword_grip_ml02": {
+    "base_unit": "content/weapons/player/melee/combat_sword/attachments/grip_ml02/grip_ml02",
+    "attach_node": "rp_combat_sword_chained_rig"
+  },
+  "content/items/weapons/player/ranged/underbarrels/crossbow_underbarrel_ml01": {
+    "base_unit": "content/weapons/player/ranged/crossbow/attachments/underbarrel_ml01/underbarrel_ml01",
+    "attach_node": "ap_underbarrel_01"
+  },
+  "content/items/weapons/player/melee/connectors/2h_maul_connector_01": {
+    "base_unit": "content/weapons/player/melee/2h_maul/attachments/connector_01/connector_01",
+    "attach_node": "ap_connector_01"
+  },
+  "content/items/weapons/player/ranged/recievers/autogun_rifle_killshot_receiver_05": {
+    "base_unit": "content/weapons/player/ranged/autogun_rifle_killshot/attachments/receiver_03/receiver_03",
+    "attach_node": "rp_autogun_killshot_chained_rig"
+  },
+  "content/items/weapons/player/ranged/sights/autogun_rifle_killshot_sight_02": {
+    "base_unit": "content/weapons/player/ranged/autogun_rifle_killshot/attachments/sight_02/sight_02",
+    "attach_node": "ap_sight_01"
+  },
+  "content/items/weapons/player/ranged/barrels/crossbow_barrel_ml01": {
+    "base_unit": "content/weapons/player/ranged/crossbow/attachments/barrel_ml01/barrel_ml01",
+    "attach_node": "ap_barrel_01"
+  },
+  "content/items/weapons/player/ranged/rails/lasgun_rifle_rail_02": {
+    "base_unit": "content/weapons/player/ranged/lasgun_rifle/attachments/rail_02/rail_02",
+    "attach_node": "ap_sight_01"
+  },
+  "content/items/weapons/player/ranged/sights/shotgun_pump_action_sight_03": {
+    "base_unit": "content/weapons/player/ranged/shotgun_pump_action/attachments/sight_03/sight_03",
+    "attach_node": "ap_sight_01"
+  },
+  "content/items/weapons/player/ranged/grips/crossbow_grip_01": {
+    "base_unit": "content/weapons/player/ranged/crossbow/attachments/grip_01/grip_01",
+    "attach_node": "ap_grip_01"
+  },
+  "content/items/weapons/player/ranged/barrels/lasgun_rifle_elysian_barrel_06": {
+    "base_unit": "content/weapons/player/ranged/lasgun_rifle_elysian/attachments/barrel_06/barrel_06",
+    "attach_node": "ap_barrel_01"
+  }
+}

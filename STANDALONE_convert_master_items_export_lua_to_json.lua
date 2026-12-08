@@ -1,6 +1,9 @@
 -- ##################################
--- Self‑contained JSON encoder (no external libraries)
+-- Data
 -- ##################################
+-- #################
+-- Self‑contained JSON encoder (no external libraries)
+-- #################
 -- JSON encoding, mimicing cjson.encode
 local function encode_json(val, indent)
     indent = indent or 0
@@ -71,13 +74,9 @@ local function encode_json(val, indent)
     end
 end
 
--- ##################################
--- Data
--- ##################################
 -- #################
--- Imports (cjson removed – we use our own encoder)
+-- Loading Files
 -- #################
-
 -- arg[1] is the second cli argument (the one after the name)
 -- Lua is 1-indexed elsewhere, but not here
 local master_items_file_name = arg[1] or "master_items_export.lua"
